@@ -1,7 +1,7 @@
 (function () {
   // ===== CẤU HÌNH (sửa ở đây) =====
   var CONFIG = {
-    frameUrl: "https://raw.githubusercontent.com/Duy0920/tetframe/main/",
+    frameUrl: "nnnnnnnnnnnnnnnnnnnnnn",
     frameScale: 1,     // phóng to/thu nhỏ khung
     frameOffsetX: 0,   // dịch ngang (px): + sang phải, - sang trái
     frameOffsetY: 0,   // dịch dọc (px): + lên, - xuống
