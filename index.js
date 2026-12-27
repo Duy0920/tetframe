@@ -4,7 +4,7 @@
     frameUrl: "https://raw.githubusercontent.com/Duy0920/tetframe/main/tet_frame.png",
     frameScale: 1,     // phóng to/thu nhỏ khung
     frameOffsetX: 0,   // dịch ngang (px): + sang phải, - sang trái
-    frameOffsetY: -24,   // dịch dọc (px): + lên, - xuống
+    frameOffsetY: -17,   // dịch dọc (px): + lên, - xuống
     targets: ["MessagesWrapper", "Messages", "ChatView", "Chat"],
   };
   // =================================
